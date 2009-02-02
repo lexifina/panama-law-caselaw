@@ -1,0 +1,895 @@
+---
+court: "Corte Suprema de Justicia de Panamá"
+date: 2009-02-02
+number: "Fallo N° 658 de 2009-02-02"
+url: "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2000/2009/FALLO/Administrador%20Legispan_26394-A_2009_10_22_CORTE%20SUPREMA%20DE%20JUSTICIA%20-%20SALA%20TERCERA%20DE%20LO%20CONTENCIOSO_658.pdf"
+source: "Gaceta Oficial de Panamá, via Legispan (Asamblea Nacional)"
+page: "https://legispan.asamblea.gob.pa/norms/d58459d5-9d8c-4584-ac94-ef0b47ca863b"
+sala: "Sala Tercera De Lo Contencioso"
+gaceta_oficial: "26394-A de 2009-10-22"
+text_source: "text by OCR (Tesseract 5.4, tessdata_fast, spa, 300 dpi) of the scanned PDF the court publishes (no text layer); cut from the Gaceta issue"
+---
+
+# Fallo N° 658 de 2009-02-02: D.C.A. DE NULIDAD INTERPUESTA POR LA FIRMA ALEMAN, CORDERO, GALINDO & LEE, EN REPRESENTACION DE CABLE & WIRELESS PANAMA, S.A. PARA QUE SE DECLAREN NULOS POR ILEGALES LOS NUMERALES 3 Y 4 DEL PUNTO A Y C DE LA RESOLUCION No.JD-4971 DE 30 DE SEPTIEMBRE
+
+ENTRADA No. 658-05
+
+DEMANDA CONTENCIOSO ADMINISTRATIVA DE NULIDAD, INTERPUESTA POR LA FIRMA DE
+ABOGADOS ALEMÁN, CORDERO, GALINDO £: LEE, QUIEN ACTÚA EN REPRESENTACIÓN DE CABLE
+WIRELESS PANAMÁ S.A., PARA QUE 5E DECLAREN NULOS, POR ILEGALES, LOS NUMERALES 3 Y 4 DEL
+PUNTO "A" Y EL PUNTO "C” DE LA RESOLUCIÓN NO. JD-4971 DE 30 DE SEPTIEMBRE DE 2004, DICTADA
+POR EL ENTE REGULADOR DE LOS SERVICIOS PÚBLICOS, SU ACTO CONFIRMATORIO Y PARA QUE SE
+HAGAN OTRAS DECLARACIONES.
+
+MAGISTRADO PONENTE: ADAN ARNULFO ARJONA L.
+CORTE SUPREMA DE JUSTICIA.- SALA DE LO CONTENCIOSO ADMINISTRATIVO.
+Panamá, dos (2) de febrero de dos mil nueve (2009).-
+VISTOS:
+
+La firma forense ALEMAN, CORDERO, GALINDO Y LEE, quien actúa en representación de CABLE AND
+WIRELESS PANAMA, S.A., ha presentado demanda contencioso administrativa de nulidad, a fin de que se declaren
+nulos, por ilegales, los numerales 3 y 4 del punto "A" y el punto "C” de la Resolución No. JD-4971 de 30 de septiembre
+de 2004, emitida por el Ente Regulador de los Servicios Públicos (ahora AUTORIDAD NACIONAL DE LOS
+SERVICIOS PÚBLICOS, en adelante, la autoridad), su acto confirmatorio y para que se hagan otras declaraciones.
+
+I. ACTO ADMINISTRATIVO IMPUGNADO
+
+El acto administrativo impugnado lo constituye la Resolución N* JD-4971 de 30 de septiembre de 2004 -específicamente
+los numerales 3 y 4 del punto A y el punto C-, proferida por el Ente Regulador de los Servicios Públicos, mediante la cual
+se resolvió dictar algunas directrices relacionadas con los comentarios y recomendaciones recibidos en la audiencia
+pública celebrada el 14 de junio de 2004, transcurrido un (1) año de la apertura a la competencia de los servicios básicos
+de telecomunicaciones, con el propósito de agilizar la labor de fiscalización y control de los servicios básicos en
+referencia y promover un régimen de libre y leal competencia entre los prestadores de los servicios básicos de
+telecomunicaciones, tal como consta en Gaceta Oficial N* 25,165 de 25 de octubre de 2004, visible a fojas 2 y siguientes
+del expediente contentivo del presente proceso.
+
+Los puntos que impugna el demandante guardan relación con el trato igualitario, equidad y buena fe (numeral 3) y
+acuerdos interempresas para concesionarios que presten más de un servicio de telecomunicaciones (numeral 4), en materia
+de interconexión (punto A) y lo referente a lo dispuesto en materia de acceso a los números de marcación abreviada
+(1XX) (punto €),
+
+II. FUNDAMENTO DE LA DEMANDA
+
+La sociedad demandante estructura su pretensión de ilegalidad contra el Acto Administrativo acusado sosteniendo que con
+el mismo se han infringido un conjunto de normas jurídicas, como se indica a continuación:
+
+“0. DE
+
+NS ER . a .e
+
+La sociedad CABLE £ WIRELESS PANAMA, S.A. sostiene como fundamento de su pretensión de ilegalidad que la
+autoridad, supuestamente, se atribuye funciones jurisdiccionales para resolver controversias entre los concesionarios, sin
+facultad legal para ello; estableció una obligación para la realización de acuerdos interempresas y estableció cargos de
+interconexión mediante una resolución de carácter general y en abstracto, sin que la ley otorgue tal facultad y sin incluir
+una tasa de retorno razonable, ni la totalidad de costos directos asociados a la interconexión.
+
+En seguimiento de su pretensión, la sociedad demandante alega como violados el artículo 19, numeral 14 de la Ley 26 de
+1996, los artículos 44.4, 47, 188, 189, 198, 199, 200, 201, 202, 210 y 214 del Decreto Ejecutivo N* 73 de 1997 y el
+artículo 1105 del Código Civil,
+
+III. INFORME DE ACTUACIÓN DEL ENTE DEMANDADO
+
+La Secretaria General de la autoridad, mediante Nota N* SG-12-189-05 de 9 de diciembre de 2005, remitió a este Tribunal
+el Informe Explicativo de Conducta en el que expuso los motivos de hecho y de derecho que fundamentaron su actuación
+(fs. 60 a 64) y que veremos a continuación:
+
+1.- Las directrices establecidas en los puntos, objeto de la demanda contencioso-administrativa, son normas ampliamente
+conocida por la empresa de telefonía, puesto que su propio contrato de concesión (cláusulas 30, 31 Y 46), la obligan a
+cumplir con los principios de neutralidad, no discriminación e igualdad de acceso; colaborar con los otros concesionarios
+en material de interconexión, así como observar las reglas de competencia establecidas en el Reglamento de
+Telecomunicaciones.
+
+2.- La autoridad emitió el acto administrativo, objeto de impugnación, en ejercicio de su facultad reguladora y como
+garante de un régimen de libre y leal competencia, dadas las constantes quejas de los operadores entrantes por la negativa
+de la empresa de telefonía de cumplir con las obligaciones que le impone la Ley, su reglamento y el contrato de
+concesión, extendiéndose al resto de los operadores locales, debido al trato que debe dársele de manera igualitaria a todos
+los concesionarios.
+
+3.- El tema de acceso es fundamental para la competencia. Por tanto, para garantizar ese acceso, la autoridad fijó una
+compensación al operador de telefonía pública que tiene que realizar la programación.
+
+4.- Los cargos fijado por la autoridad han tomado en cuenta los principios y teorías económicas generalmente aceptadas.
+IV. POSICIÓN DE LA PROCURADURÍA DE LA ADMINISTRACIÓN
+
+La Procuraduría de la Administración a través de su Vista No.324 de 19 de mayo de 2006 expresó su opinión en relación
+con el mérito de la demanda propuesta, y consideró que el Acto Administrativo recurrido es conforme a la Ley, con apoyo
+en los siguientes señalamientos:
+
+1.- La directrices contenidas en la decisión administrativa parcialmente impugnada, tiene su fundamento en el numeral 2
+del artículo 5 de la Ley 31 de 1991 que faculta a la autoridad para velar porque los concesionarios presten los servicios de
+telecomunicaciones conforme a los principios de trato igualitario y de acceso universal, asegurando la continuidad,
+calidad y eficiencia de tales servicios en todo el territorio nacional.
+
+2.- Lo actuado por la autoridad se sustentó en el artículo 44 (4), 47, 188, 189, 210, 214, 249 y 254 (1) del Decreto
+Ejecutivo 73 de 1997; en el Artículo 19 (14) de la Ley 26 de 1996; en el acápite 20.1 del numeral 20 de las Normas para la
+Prestación del Servicio de Telecomunicación Básico Local (101) del Anexo A de la Resolución JD-2802 de 11 de junio de
+2001 y en el Literal "h" de la Resolución JD-3518 de 25 de septiembre de 2002.
+
+V. EXAMEN Y DECISIÓN DE LA SALA TERCERA
+
+Luego de cumplidas las etapas procesales correspondientes, la presente controversia se encuentra en condiciones de ser
+decidida, tarea que pasa a desarrollarse seguidamente:
+
+FUNDAMENTOS DE LA DECISIÓN.
+1. Competencia.
+
+Esta Sala de la Corte Suprema de Justicia es competente para conocer y decidir de las acciones
+Contencioso-Administrativa de Nulidad que se propongan contra los Decretos, órdenes, resoluciones y demás actos
+individuales que, en materia administrativa, se acusen de ilegaJes, conforme lo establece el numeral 1 del artículo 97 del
+
+option. .
+2 Legitimación Activa y Pasiva
+
+En el presente caso, ila sociedad CABLE £ WIRELESS PANAMA, S.A., comparece mediante apoderado y propone en
+tiempo oportuno nes Contencioso-Administrativa de Nulidad en contra de los numerales 3: y'4 def: Pinto A y el
+Punto € de la Resolución No. JD 4971 de 30 de septiembre de 2004, proferida por el ENTE REGULADOR PE LOS
+
+e Doa a
+
+SERVICIOS PUBLICOS (ahora AUTORIDAD NACIONAL DE LOS SERVICIOS PUBLICOS), mediante la cual se
+emiten ciertas directrices en el sector de telecomunicaciones, razón por la que se encuentra legitimada para reclamar su
+ilegalidad.
+
+El fundamento medular del acto impugnado consiste en determinar si las directrices emitidas por la autoridad en materia
+de interconexión y acceso a números de marcación abreviada, han sido establecidas de conformidad con el ordenamiento
+jurídico que regula el tema de las telecomunicaciones.
+
+A continuación, la transcripción literal de las normas que se estiman violadas:
+
+"A. EN MATERIA DE INTERCONEXIÓN:
+
+3. Trato igualitario, equidad y buena fe: Los concesionarios deberán ofrecerse entre ellos trato igualitario no
+discriminatorio y equitativo, así mismo deben negociar sus acuerdos de interconexión al amparo del principio de la buena
+fe, por tanto:
+
+3.1 En el supuesto en que un concesionario niegue una solicitud de equiparación o una solicitud de equidad o de trato
+igualitario, el solicitante podrá requerir la intervención del Ente Regulador.
+
+3,2 Luego de que el Ente Regulador conozca los motivos por los cuales un concesionario haya negado el ofrecimiento de
+trato equitativo e igualitario para con otros concesionarios, éste contará con un término de sesenta (60) días calendario
+para analizar y ordenar mediante Resolución motivada la equiparada entre ambas empresas.
+
+3.3 El Reglamento de Telecomunicaciones establece que los concesionarios deben negociar de buena fe los acuerdos de
+interconexión, por lo tanto, el Ente Regulador entenderá como indicio en contra del principio de buena fe, toda conducta
+por parte de los concesionarios que ocasione dilación injustificada en las negociaciones que sobre interconexión deben
+realizar las partes en el término de 120 días que dispone el Reglamento. Lo anterior, dará lugar a que esta Entidad
+Reguladora imponga las sanciones que correspondan, previo procedimiento sancionador.
+
+4. Acuerdos interempresas para concesionarios que presten más de un servicio de telecomunicaciones:
+
+4.1. Con el objeto de evitar un trato discriminatorio y no igualitario para con otros concesionarios, los concesionarios que
+presten más de un servicio de telecomunicaciones deberán presentar para su correspondiente registro ante el Ente
+Regulador, sus acuerdos de interconexión interempresas, para lo cual contarán con un plazo de cuarenta y cinco (45) días
+calendario a partir de la fecha en que sea ejecutoriada esta resolución.
+
+4.2, El Ente Regulador evaluará y aprobará los términos y condiciones de los acuerdos de interconexión interempresas, a
+fin de propiciar que los mismos cumplan con el principio de tratamiento igualitario y no discriminatorio y que los cargos
+sean basados en costos
+
+C. EN MATERIA DE ACCESO A LOS NÚMEROS DE MARCACIÓN ABREVIADA (1XX):
+
+Los concesionarios deben proceder, de manera inmediata, a activar desde los terminales públicos y semipúblicos de su
+propiedad, el Código de Marcación Abreviada N* 1XX, para ser utilizado en el servicio de sistemas de acceso a las
+tarjetas de débito y crédito (tarjetas prepagadas) de los concesionarios que así lo soliciten, para lo cual el Ente Regulador:
+
+1. FIJA en B/.0.0184 el cargo total por minuto de tráfico dentro de la misma área de tasación local, que deberán pagar los
+concesionarios que posean Código de Marcación Abreviada N* XX, por la utilización de los terminales públicos y
+semipúblicos para acceder a la plataforma de prepago de los concesionarios solicitantes del acceso.
+
+2. FIJA en B/.0.0810 el cargo total por minuto de tráfico fuera del área de tasación local, que deberán pagar los
+concesionarios que posean Código de Marcación Abreviada N* 1XX por la utilización de los terminales públicos y
+semipúblicos para acceder a la plataforma de prepago de dichos concesionarios”.
+
+Por otra parte, las normas cuya violación ha sido alegada son del tenor siguiente:
+
+"Ley 26 de 1996:
+
+Artículo 19: Atribuciones del Ente Regulador. Para el cumplimiento de sus objetivos, el Ente Regulador dendrá as
+
+funciones y atrihugiones siguientes: O a,
+
+14. Arbitrar conflictos entre las empresas prestadoras de los servicios y los otros organismos del Estado, los municipios o
+los clientes, en las áreas de su competencia”,
+
+Decreto Ejecutivo 73 de 1997:
+
+"Artículo 44, El Ente Regulador podrá dictar normas técnicas y de gestión referidas, entre otros, a las siguientes materias
+de su competencia:
+
+44.4. Solución de controversias entre concesionarios;
+
+"
+
+"Artículo 47: El objetivo del Ente Regulador es promover el interés público; fomentar y preservar una libre, leal y efectiva
+competencia entre los concesionarios de servicios de telecomunicaciones, a fin de asegurar la mayor calidad de servicios a
+precios asequibles; así como garantizar el cumplimiento de los principios de no discriminación, equidad y neutralidad de
+tratamiento en la prestación de dichos servicios”.
+
+"Artículo 188: El Ente Regulador propiciará que las interconexiones de las redes de telecomunicaciones se lleven a cabo
+de forma equitativa. En tal sentido, a solicitud de parte, dictará mandatos de interconexión, los que podrán incluir las
+tarifas, cargos y otros términos y condiciones de interconexión”,
+
+"Artículo 189: Los concesionarios estarán obligados a interconectar sus redes con las redes de otros concesionarios que lo
+soliciten y proporcionar e instalar elementos de red, funciones y capacidades de acuerdo con los principios de neutralidad,
+no discriminación e igualdad de acceso conforme a los términos y condiciones técnicas y económicas negociados de
+buena fe entre ellos y a la Ley, al presente reglamento que los demás reglamentos aplicables, siempre que:
+
+189,1 Se haya presentado una solicitud para la interconexión, o el Ente Regulador haya expedido una Resolución
+ordenando la interconexión,
+
+"Artículo 198: Los concesionarios realizarán sus mejores esfuerzos para alcanzar un acuerdo dentro de los ciento veinte
+(120) días calendario desde que el concesionario solicitante envíe una copia de la solicitud de interconexión al Ente
+Regulador, en la que conste que la parte solicitada ha recibido la solicitud".
+
+"Artículo 199: De no llegarse a un acuerdo en el plazo establecido en el artículo anterior, cualquiera de las partes podrá
+solicitar la intervención del Ente Regulador. La solicitud se hará por escrito y describirá los puntos en desacuerdo entre las
+partes. El Ente Regulador correrá traslado de la respectiva solicitud a la otra parte dentro de los cinco (5) días calendario
+siguientes a la presentación de dicha solicitud. El Ente Regulador limitará su intervención a la resolución de los temas en
+controversia, salvo en los casos en que determine que el acuerdo contiene elementos anticompetitivos, discriminatorios o
+violatorios de la ley o los reglamentos pertinentes. Sin perjuicio de lo anterior, a partir del momento en que cualquiera de
+las partes haya solicitado la intervención del Ente Regulador, éste podrá ordenar la interconexión inmediata, la cual
+seguirá en vigor hasta la resolución final de la controversia".
+
+“Artículo 200: En caso de desacuerdo, ambas partes enviarán al Ente Regulador una oferta final, y la sustentarán con la
+documentación que el Ente Regulador les solicite. La oferta final y la sustentación deberán presentarse al Ente Regulador
+dentro de los cinco (5) días calendario contados a partir de la fecha en que el Ente Regulador lo solicite. Si cualquiera de
+las partes no presenta su oferta final en ese plazo, el Ente Regulador impondrá la oferta de la otra parte".
+
+"Artículo 201: Una vez que las partes hayan presentado su oferta final al Ente Regulador, este les concederá un plazo de
+tres (3) días calendario, para que con participación del Ente Regulador, concilien sus diferencias".
+
+"Artículo 202: El Ente Regulador, una vez vencido el período de conciliación a que se refiere el artículo anterior,
+dispondrá de noventa (90) días calendario para tomar una decisión".
+
+"Artículo 210: La interconexión será de igual calidad a la que el concesionario se provea a sí mismo o a cualquier otro
+concesionario, y sus precios y términos serán justos y razonables, los cuales incluirán una tasa de retorno razonable".
+
+"Artículo 214: En la medida de lo posible, todos los costos directos asociados con la interconexión deben estar reflejados
+en lps *afERS per, .estos servicios, Por ejemplo, el precio de la conmutación, o de circuitos o canales dedicados utilizados
+páfa: énlazar «dos rédes dedicadas o conmutadas no debe ser superior al cargo al por menor vigente por. funciones
+
+equivalentes, incltidas' en las cláusulas de cargos de los acuerdos de servicio. a ce,
+
+o
+
+Los cargos de acceso e interconexión deberán reflejar descuentos por el volumen en los precios al por menor, cuando
+corresponda.
+
+Los costos no recurrentes extraordinarios asociados con la satisfacción de la demanda de interconexión de un
+concesionario se deberán recuperar de manera equitativa en un período de tiempo fijo. Este mecanismo se aplicará en
+casos tales como el establecimiento inicial de un sistema que permita a los clientes escoger al concesionario de los
+servicios básicos de telefonía nacional o internacional que terminará su llamada; una vez concluido este período la entrada
+de un nuevo concesionario de servicio básico de telefonía nacional o internacional se convertirá en un costo normal de
+operación y se verá reflejado en el precio de los servicios de acceso de larga distancia”.
+
+Código Civil:
+
+"Artículo 1105: Contrato o convenio es un acto por el cual una parte se obliga para con la otra a dar, hacer o no hacer
+alguna cosa. Cada parte puede ser de una o muchas personas”.
+
+De las constancias probatorias visibles en autos se desprende que la actuación del Ente Regulador surge a consecuencia de
+una audiencia pública celebrada el 14 de junio de 2004 con el objeto de escuchar comentarios y opiniones sobre el
+comportamiento del sector telecomunicación y recibir recomendaciones sobre las posibles directrices que debería
+establecer la autoridad para agilizar la labor de fiscalización y control de los servicios básicos de telecomunicaciones,
+luego de transcurrido un año de la apertura de la competencia de dichos servicios.
+
+Es importante que tomemos en consideración que el día 2 de enero de 2003 se abrió a competencia el mercado de los
+servicios básico de telefonía local, de larga distancia nacional e internacional, así como el de terminales públicos y
+semipúblicos, que hasta esa fecha fueron prestados en régimen de exclusividad por la empresa CABLE £ WIRELESS
+PANAMA, $.A. en virtud del contrato de concesión N* 134 de 29 de mayo de 1997.
+
+A fin de desarrollar la apertura del sector de telecomunicaciones, la entidad reguladora adoptó, previa consulta pública, la
+Resolución JD-2802 de 1l de junio de 2003 que contiene las normas que rigen los servicios básicos de
+telecomunicaciones desde el 2 de enero de 2003.
+
+A partir del año 2001 se otorgaron concesiones a las empresas que presentaron solicitudes para la prestación de los
+servicios básicos de telecomunicaciones en régimen de competencia y que cumplieron con los requisitos correspondientes.
+Sin embargo, la entrada al mercado se vio limitada por razón del comportamiento del operador establecido, Cable $
+Wireless Panama, por lo que fueron presentadas innumerables quejas de los operadores entrantes, mismas que a su vez
+implicaron que la autoridad aprobara la realización de una audiencia pública el 7 de junio de 2004,
+
+El precitado acto público tuvo como finalidad escuchar los comentarios y opiniones sobre el comportamiento del
+mercado, transcurrido un año de su apertura y sirvió para recibir sugerencias sobre la implementación de nuevas
+directrices en temas sensitivos para la competencia, tales como interconexión, programación de las solicitudes de los
+clientes para nuevos operadores, programación de números de marcación abreviada, entre otros,
+
+El acto administrativo impugnado, surge pues, de los comentarios recibidos y de un exhaustivo análisis efectuado por la
+autoridad, quien se vio precisada a establecer las directrices generales de obligatorio cumplimiento para los agentes del
+mercado de los servicios básicos de telecomunicaciones.
+
+De la simple lectura de la resolución JD-4971 de 30 de septiembre de 2004 se desprende que la autoridad, haciendo uso de
+sus amplias facultades para intervenir en nombre del Estado, pretende promover la libre y leal competencia entre los
+agentes del mercado de los servicios básicos de telecomunicaciones.
+
+Observa esta Sala que existen antecedentes en los que se establecen procedimientos para que la autoridad resuelva
+controversias, en caso que los concesionarios no se pongan de acuerdo en temas específicos regulados en la Resolución
+JD-2802 de 2001.
+
+A juicio de esta Superioridad, las directrices establecidas por la autoridad en los numerales 3 y 4 del punto A y en el punto
+C de la Resolución JD-4971 de 30 de septiembre de 2004, surgen o son la consecuencia directa del deber de fiscalizar el
+cumplimiento de las concesiones que se otorguen para la prestación de los servicios de telecomunicaciones (artículo 5 de
+la Ley 31 de 1996).
+
+En esta misma línea de pensamiento, cabe señalar que en lo que atañe específicamente al sector de las
+telecomunicaciones, la Ley le reconoce a la autoridad atribuciones explícitas para fijar las directrices técnicas y de gestión
+que requiera la actividad, al igual que la faculta para adoptar las medidas necesarias para que los servicios de
+telecomunicaciones se brinden en forma eficiente, ininterrumpida, sin interferencias ni discriminaciones, como se aprecia
+claramente del contenido del artículo 73 numeral 4to. de la Ley 31 de 8 de febrero de 1996 que se cita a continuación:
+
+"Artículo 73. Enadición.a las funciones y atribuciones generales del Ente Regulador de los Servicios Públicos señaladas
+en su ley constitutiva, és ste tendrá las siguientes atribuciones en materia de telecomunicaciones: A
+
+4. A r las medidas necesarias, para procurar que los servicios de telecomunicaciones se brinden en forma
+eficiente, ininterrumpida, sin interferencias y discriminaciones;"
+
+La Sala estima que las directrices contenidas en los numerales 3 y 4 del punto A de la resolución atacada, relativas al trato
+igualitario, de equidad y buena fe que debe existir en materia de interconexión, aseguran la continuidad, calidad y
+eficiencia del servicio de telecomunicaciones en el territorio nacional y no vulneran en formal alguna las disposiciones
+legales que según la parte demandante han sido infringidas.,
+
+Lo dispuesto en los apartados 3.1., 3.2. y 3.3. del numeral 3 del acápite A de la resolución administrativa impugnada prevé
+la posibilidad de que se requiera la intervención de la autoridad en caso de que un concesionario niegue una solicitud de
+equiparación o una solicitud de equidad o de trato igualitario, otorgándole a dicha autoridad el término de 60 días
+calendario para que analice los motivos por los cuales un concesionario haya incurrido en tal negativa y en caso de que
+proceda, ordene la equiparación. Adicionalmente, prevé la posibilidad de que la autoridad reguladora imponga sanciones,
+previo procedimiento sancionador, en los casos en que la conducta de los concesionarios ocasione dilación injustificada en
+las negociaciones que sobre interconexión deben realizar las partes en el término dispuesto en el Reglamento.
+
+Estima esta Superioridad que las directrices enunciadas no contradicen las disposiciones legales cuya infracción ha sido
+alegada. Por el contrario, han sido dictadas en concordancia con la facultad legal de intervenir en el conflicto particular
+que está impidiendo el cumplimiento de la obligación legal de interconexión en atención al interés público que se pretende
+proteger con ella,
+
+En esta misma línea de pensamiento, el numeral 4 del punto A de la resolución administrativa impugnada que se refiere al
+deber de los concesionarios que presten más de un servicio de telecomunicaciones de presentar sus acuerdos de
+interconexión interempresas, en un plazo de 45 días, con el objeto de evitar un trato discriminatorio y no igualitario con
+otros concesionarios, constituye una directriz fundamentada en el artículo 188 del Decreto Ejecutivo 73 de 1997 que a la
+letra señala: :
+
+"Artículo 188: El Ente Regulador propiciará que las interconexiones de las redes de telecomunicaciones se lleven a cabo
+de forma equitativa. En tal sentido, a solicitud de parte, dictará mandatos de interconexión, los que podrán incluir las
+tarifas, cargos y otros términos y condiciones de interconexión”.
+
+Por su parte, el punto € de la resolución impugnada, constituye una directriz que se encuentra dirigida a que los
+concesionarios procedan de manera inmediata a activar desde los terminales públicos y semipúblicos de su propiedad el
+acceso a los números de marcación abreviada (1XX), para ser utilizado en el servicio de sistemas de acceso a las tarjetas
+de débito y crédito (tarjetas prepagadas) y para ello fija los correspondientes cargos por minuto.
+
+A juicio de esta Sala la precitada directriz, de carácter general que aplica de manera igualitaria a todos los operadores de
+terminales públicos y semipúblicos, se fundamenta en los artículos 214, 249 y 254 (1) del Decreto Ejecutivo 73 de 1997.
+Adicionalmente, cabe señalar que el Plan Nacional de Numeración contempla la obligación de todos los operadores de
+programar en sus redes los números de marcación abreviada que la autoridad asigne para que los concesionarios puedan
+ofrecer y prestar sus servicios al público en general.
+
+Coincidimos con la postura de la entidad demandada cuando señala que "El tema de acceso es fundamental para la
+competencia y, para garantizar ese acceso, el Ente Regulador fijó una compensación al operador de telefonía pública que
+tiene que realizar la programación..." (ver foja 64 del expediente).
+
+Con relación al tema en comento, la demandante se opone a que la autoridad haya fijado el cargo de dicha programación,
+ya que a su juicio, no se incluyó una tasa de retorno,
+
+En ese sentido, estima la Sala que los cargos fijados por la autoridad han considerado los principio y teorías económicas
+generalmente aceptadas y que el cargo de acceso fijado en la resolución impugnada busca compensar al operador de los
+terminales públicos el costo adicional en el que tiene que incurrir por programar en su red, los números de marcación
+abreviada de sus competidores, para que los usuarios de los terminales públicos puedan acceder a las plataformas de
+prepago de los operadores entrantes, Tal como lo señala la autoridad demandada "...dentro de la inversión que tenía que
+realizar CWFB Ellatquier otro operador de terminales públicos se contempló dentro de esa estructura de costo, el costo de
+capital que, como bien Sóngce CWP, incluye su tasa de retorno” (ver foja 64 del expediente).
+
+DECISIÓN:
+Dadas las anteriores consideraciones, esta Superioridad procede a desestimar los cargos de ilegalidad planteados por la
+demandante en su libelo de demanda.
+
+En mérito de lo expuesto, la Sala Tercera de la Corte Suprema de Justicia, administrando justicia en nombre de la
+República y por autoridad de la Ley, RESUELVE Y DECLARA:
+
+1. QUE NO ES ILEGAL la Resolución No. JD-4971 de 30 de septiembre de 2004, expedida por el ENTE
+REGULADOR DE LOS SERVICIOS PUBLICOS (ahora AUTORIDAD NACIONAL DE LOS SERVICIOS
+PUBLICOS).
+
+2. QUE SE NIEGAN las demás declaraciones impetradas por la sociedad CABLE £ WIRELESS PANAMA, S.A. en la
+acción que dio origen al presente proceso.
+
+NOTIFIQUESE,
+ADAN ARNULFO ARJONA L.
+VICTOR L. BENAVIDES P.
+WINSTON SPADAFORA F.
+JANINA SMALL
+SECRETARIA
+Entrada No.767-03 Magistrado Ponente: VICTOR L, BENAVIDES P.
+
+DEMANDA CONTENCIOSO ADMINISTRATIVA DE NULIDAD interpuesta por la licenciada Ada Lourdes Vergara,
+actuando en nombre y representación de Tilza de Him, Deccy de Espinosa, Rubén Patiño, Sergio González, Franklin
+Valerin, Manuel Pardo, Margarita Martínez y Rodrigo Rodríguez para que se declare nula, por ilegal, la Cláusula Primera
+del Convenio S/N de 5 de Agosto de 2002 "Convenio de intercambio de prestación de servicios entre la Autoridad de
+Tránsito y Transporte Terrestre y el Municipio de Panamá", publicado en la Gaceta Oficial N* 24, 727 de 27 de enero de
+2003.
+
+CORTE SUPREMA DE JUSTICIA. SALA TERCERA CONTENCIOSO ADMINISTRATIVO.
+Panamá, dos (2) de febrero de dos mil nueve (2009),
+VISTOS:
+
+La licenciada Ada Lourdes Vergara, actuando en nombre y representación de Tilza de Him, Deccy de Espinosa, Rubén
+Patiño, Sergio González, Franklin Valerin, Manuel Pardo, Margarita Martínez y Rodrigo Rodríguez, ha interpuesto
+demanda contencioso administrativa de nulidad para que se declare nula, por ilegal, la Cláusula Primera del Convenio S/N
+de 5 de Agosto de 2002 "Convenio de intercambio de prestación de servicios entre la Autoridad de Tránsito y Transporte
+Terrestre y el Municipio de Panamá”, publicado en la Gaceta Oficial N? 24, 727 de 27 de enero de 2003.
+
+Esta demanda contencioso administrativa de nulidad fue admitida por la Sala Tercera mediante Auto de dieciséis (16) de
+marzo de 2006. Cabe advertir que por medio de la Resolución de 23 de febrero de 2006, esta Superioridad no accedió a la
+solicitud de suspensión provisional de los efectos de la Cláusula Primera del Convenio de Intercambio de Prestación de
+Servicios, celebrado el 5 de agosto de 2002 entre la Autoridad de Tránsito y Transporte Terrestre y el Municipio de
+Panamá.
+
+A
+
+LA PRETENSION Y SU FUNDAMENTO.
+
+En la presente demanda se formula como pretensión, que la Sala Tercera declare la nulidad por ilegal de la Cláusula
+Primera del Convenio de intercambio de prestación de servicios, celebrado el 5 de agosto de 2002 entre la Autoridad de
+Tránsito y Transporte Terrestre y el Municipio de Panamá, que a la letra dice:
+
+CLÁUSULA PRIMERA: Declaran ambas partes que el objeto de este convenio es que LA AUTORIDAD incluya el Paz
+y Salvo del MUNICIPIO DE PANAMÁ como requisito previo para la entrega de su Paz y Salvo, y que-el-MUNICIPIO
+DE PANAMÁ incluya el Paz y Salvo de LA AUTORIDAD como requisito previo para las transacciones deehicilos.
+
+Sostiene la parte actora, que el acto impugnado ha infringido los artículos 3, 9 y 83 numerales 3, 4 y 5 de. py 06 %
+1973, y modificada por] la Ley 52 de 1984; el artículo 1108 del Código Civil; y el artículo 21 de la ¡Ley 15 de dl abyíl de
+
+y
+
+I RM DE TA.
+
+Mediante Nota N* DS, 382 de 22 de marzo de 2006, el Alcalde de Panamá rindió su informe explicativo de conducta, en
+el cual indicó lo siguiente:
+
+El aludido Convenio antes mencionado que se encuentra debidamente refrendado por la Contraloría General de la
+República, surge como una medida activa y eficiente de cooperación y coordinación entre ambas entidades oficiales, con
+miras a reducir la grave elusión tributaria existente y, en consecuencia directa, a mejorar las recaudaciones, lo cual, al
+menos para el Municipio de Panamá, representa una prioridad urgente, habida cuenta de sus responsabilidades con la
+comunidad, que requieren de mayores inversiones públicas...
+
+.. el objetivo del Convenio es el de contar con un instrumento legal, como mecanismo lícito tendiente a reducir la elusión
+fiscal y la mora tributaria, en beneficio último de la colectividad, que se vería beneficiada con un Estado con mayor
+capacidad de realizar inversiones.
+
+Cabe agregar que en su informe, el Alcalde del Distrito de Panamá hace mención de la Sentencia de 9 de febrero de 2004,
+en donde la Sala Tercera de lo Contencioso Administrativo declaró la legalidad del Convenio que nos ocupa.
+
+Por su parte, el Director General de la Autoridad del Tránsito y Transporte Terrestre, aportó mediante Nota N?*
+133/06-DALATTT su informe explicativo de conducta a través del cual hizo los siguientes señalamientos:
+
+3. Mediante Resolución JD-ATTT-04-2004 de 05 de febrero de 2004, la Junta Directiva de la Autoridad del Tránsito y
+Transporte Terrestre autoriza al Director General de la Autoridad a rescindir el convenio de intercambio de
+prestación de servicio celebrado entre la Autoridad del Tránsito y el Municipio de Panamá,
+
+4, La decisión de rescindir el convenio de intercambio de servicios fue tomada en atención a múltiples quejas
+presentadas por los usuarios, aduciendo el cobro de boletas municipales que existían con anterioridad al convenio
+celebrado, debido a que se estaba aplicando retroactivamente.
+
+6. El convenio de prestación de servicios de 5 de agosto de 2002 fue rescindido por esta institución en atención a la
+cláusula novena de dicho convenio.
+
+7. Mediante Nota ATTT/DG/062/2004 de 5 de febrero de 2004 se le comunica al licenciado Juan Carlos Navarro,
+Alcalde del Distrito de Panamá, el contenido de la Resolución JD-ATTT-04-2004 de 05 de febrero de 2004, la cual
+rescinde el convenio de intercambio de servicios celebrado.
+
+8. A la fecha dicho convenio no está vigente toda vez que esta institución rescindió el mismo.
+
+OPINIÓN DE LA PROCURADURÍA DE LA ADMINISTRACIÓN.
+
+Por su parte, la Procuraduría de la Administración, contestó la demanda mediante Vista N* 604 de 16 de agosto de 2006,
+la cual solicita a la Sala Tercera se declare que ha operado el fenómeno jurídico denominado sustracción de materia, toda
+vez que al rescindirse el convenio demandado a través de la Resolución JD-ATTT-04-2004 de 05 de febrero de 2004, el
+objeto del proceso se ha extinguido.
+
+A
+
+DECISIÓN DE LA SALA.
+
+Verificados los trámites establecidos por Ley, la Sala Tercera de lo Contencioso Administrativo procede a resolver la
+presente controversia,
+
+Primeramente, quienes suscriben observan que con la presente demanda lo pretendido es la nulidad por ilegal la Cláusula
+Primera del Convenio de intercambio de prestación de servicios, celebrado el 5 de agosto de 2002 entre la Autoridad de
+Tránsito y Transporte Terrestre y el Municipio de Panamá.
+
+Previo al análisis de las normas que se estiman infringidas y del acto administrativo impugnado, este Tribunal Colegiado
+se percata que por medio de la Resolución JD-APT-04-2004 de 5 de febrero de 2004, la Junta Directiva de la Autoridad
+del Tránsito y Transporte Terrestre autorizó al Director General de la Autoridad, a rescindir el Convenio de Intercambio
+de Prestación de Servicios celebrado entre la Autoridad del Tránsito y el Municipio de Panamá. De igual manera, resulta
+importante destacar que por razón de la demanda contencioso administrativa de nulidad interpuesta por el licenciado
+Amilcar Bonilla, la Sala Tercera de lo Contencioso Administrativo declaró que no es ilegal el acto administrativo
+conten do efe Convenio de Intercambio de Prestación de Servicios, celebrado el 5 de agosto de 2002 entre la Autoridad
+de Tránsito y, Trásporte Terrestre y el Municipio de Panamá. (Sentencia de 9 de febrero de 2004)
+
+Ast las cosgs, en este caso valoramos que la Sala no puede emitir nuevamente un pronunciamiento de fondo sobre la
+legalidad del ac y adfninistrativo objeto de impugnación, desconociendo el precepto constitucional que establece que las
+] Setitencias que dictgiesta Sala son finales, definitivas y obligatorias. (artículo 206 de la Constitución Política), toda vez
+Ñ que la ya citada Ñepjencia de 9 de febrero de 2004 produce los efectos de cosa juzgada. ES po
+
+*
+
+En ilación, señala el ilustre jurista Jorge Fábrega Ponce en su obra Estudios Procesales, que "la cosa juzgada significa que
+se ha examinado y decidido sobre la pretensión (el fondo del proceso) que dicha pretensión no puede ser objeto de
+discusión en un nuevo proceso, ni se puede dictar sentencia en un nuevo proceso que desconozca lo resuelto en el
+primero.” (FÁBREGA, Jorge. "Estudios Procesales”, Tomo II, Editora Jurídica Panameña, Panamá, 1990, p. 789)
+
+Vale agregar, que la Sala se ha pronunciado de igual manera en Sentencia de 29 de septiembre de 2004 (demanda
+contenciosa de nulidad, interpuesta por la licenciada Odett Angélica Valle Coffre, en representación del Municipio de
+Dolega, para que se declare nulo, por ilegal, el Convenio de intercambio de prestación de servicios suscrito entre la
+Autoridad del Tránsito y Transporte Terrestre y el Municipio de Panamá de fecha 5 de agosto de 2002) y en Sentencia de
+27 de agosto de 2008 (demanda contencioso administrativa de nulidad, interpuesta por el Licenciado José A. Carrasco en
+representación del Colegio Nacional de Abogados de Panamá, para que se declare nula, por ilegal, la Cláusula primera del
+Convenio de intercambio de prestación de servicios de 5 de agosto de 2002, suscrito entre la Autoridad del Tránsito y
+transporte Terrestre y el Municipio de Panamá),
+
+En mérito de lo expuesto, la Sala Tercera de lo Contencioso Administrativo, de la Corte Suprema de Justicia,
+administrando justicia en nombre de la República y por autoridad de la Ley DECLARA QUE HAY COSA JUZGADA en
+la demanda contencioso administrativa de nulidad interpuesta por la licenciada Ada Lourdes Vergara, actuando en nombre
+y representación de Tilza de Him, Deccy de Espinosa, Rubén Patiño, Sergio González, Franklin Valerin, Manuel Pardo,
+Margarita Martínez y Rodrigo Rodríguez, para que se declare nula, por ilegal, la Cláusula Primera del Convenio S/N de 5
+de Agosto de 2002 "Convenio de intercambio de prestación de servicios entre la Autoridad de Tránsito y Transporte
+Terrestre y el Municipio de Panamá”, y ORDENA el archivo del expediente.
+
+Notifíquese, Cúmplase y Publíquese en la Gaceta Oficial.
+VICTOR L. BENAVIDES P,
+
+WINSTON SPADAFORA F.
+
+ADÁN ARNULFO ARJONA L.
+
+JANINA SMALL
+
+SECRETARIA
+
+Entrada No.702-06 Magistrado Winston Spadafora F.
+
+DEMANDA CONTENCIOSO ADMINISTRATIVA DE NULIDAD, INTERPUESTA POR EL LICDO, BRAUILIO
+ENRIQUE GONZALEZ BERNAL EN REPRESENTACIÓN DE MARIO ENRIQUE PINZON BERNAL, PARA
+QUE SE DECLARE NULO, POR ILEGAL, EL ACUERDO No.24 DEL 16 DE SEPTIEMBRE DE 1992, EMITIDO
+POR EL CONSEJO MUNICIPAL DEL DISTRITO DE DAVID.
+
+Panamá, martes 17 de febrero de dos mil nueve (2009)
+VISTOS:
+
+El licenciado Braulio Enrique González Bernal en representación de MARIO ENRIQUE PINZÓN BERNAL, ha
+interpuesto demanda contenciosa administrativa de nulidad, para que se declare, nulo, por ilegal, el Acuerdo No. 24 del 16
+de septiembre de 1992, emitido por el Consejo Municipal del Distrito de David.
+
+[. ACTO IMPUGNADO.
+
+Mediante Acuerdo No, 24 de J6 de septiembre de 1992, el Consejo Municipal del Distrito de David, considerando que las
+Instituciones Amigos del Museo y Fundación Cultural Gallegos, han solicitado que el área del Terreno Municipal ubicada
+en el Barrio Bolívar de la ciudad de David, entre Avenida Octava y Avenida Décima Este sea convertida en una en una
+vereda peatonal, acordó destinar dicho globo de terreno al tránsito peatonal, (f. 1)
+
+ll. ARGUMENTOS DEL D .
+
+El licenciado BRAULIO ENRIQUE GONZÁLEZ BERNAL, fundamenta la demanda señalando que el Consejo
+Municipal de David, con fundamento en el artículo 17, numeral 13 y numeral 7 del artículo 17 de la Ley 106 de 1973,
+expidió el Acuerdo Municipal No. 24 de 16 de septiembre de 1992, del Consejo Municipal del Distrito de David en el cual
+destina un globo de terreno ubicado en el Barrio Bolívar, entre Avenida Octava y Avenida Décima Este, al tránsito
+peatonal.
+
+Continúa su argumento, manifestando que al disponer de determinado globo de terreno, se crea una incertidumbre.ya dee,
+no se ha señaladoYa: fiñEa como tampoco la ubicación de la misma, que sirva para dar certeza jurídigá que.el globo de" .
+
+terreno es unbien municipal.-tuya disposición está a cargo del Consejo Municipal. ee NG
+
+Mp ma 7
+
+” e
+
+Lo anterior ha dado pie a que se interprete a que todo el terreno comprendido entre las avenidas octava y avenida décima
+este, es parte del paseo peatonal, afectando así la propiedad privada como es el caso de la finca 1355, inscrita en tomo
+121, folio 382, propiedad del demandante.
+
+Según opina la parte demandante, el acuerdo impugnado viene a significar una apropiación de hecho que impide que los
+propietarios dispongan de dicho bien.
+
+En tales circunstancia, considera que se han infringido los artículos 13, 17, numeral 7 y el artículo 69 de la Ley 106 de 8
+de octubre de 1973, los cuales disponen que el Consejo Municipal podrá disponer de los bienes y derechos del municipio,
+con las limitaciones que establezca la ley. De igual forma señalan estas disposiciones que el patrimonio municipal está
+constituido por el conjunto de bienes municipales, que no pertenezcan a la nación, aunado a que la construcción de vías
+públicas municipales deberá hacerse con base a planos reguladores.
+
+Desde el punto de vista del actor, el acto impugnado ha dispuesto de bienes de propiedad privada cuando la norma
+establece facultades al Consejo Municipal para disponer solamente de bienes municipales, y en el caso bajo estudio, no se
+determina que el globo de terreno destinado para un paso peatonal, es de propiedad del municipio de David. En caso de
+disponer de un bien de propiedad privada, debió seguirse un proceso de expropiación, lo que a consideración del
+demandante, no se llevó a cabo.
+
+Así también señala, que el Consejo Municipal debió establecer en el citado acuerdo, los planos reguladores que exige el
+artículo 13 de la Ley 106 de 1973, ya que de esa manera hubiese sido posible determinar los límites y linderos correctos
+sin menoscabar la propiedad privada.
+
+TIT. INFORME EXPLICATIVO DE CONDUCTA .
+
+Por su parte, el Consejo Municipal de David, mediante informe de conducta que reposa a fojas 15 y 16 del expediente
+judicial, manifestó que al momento de aprobar el acuerdo Municipal No. 24 de 16 de septiembre de 1992, no se mencionó
+las fincas sobre las cuales iba a estar ubicada la vereda peatonal, debido a que dichas tierras colindantes entre Avenida
+Octava y Avenida Décima, son municipales,
+
+De igual forma señala que no se ha establecido la ubicación de la finca descrita por el demandante, lo que debió efectuarse
+a través de una inspección judicial, a fin de verificar que con la vereda peatonal, se ha afectado la propiedad privada.
+
+IV. OPINIÓN DE LA PROCURADURÍA DE LA ADMINISTRACIÓN.
+
+Mediante Vista No. 488 de 12 de julio de 2007, emite concepto el señor Procurador de la Administración indicando que
+no se observa en el proceso las constancias que indiquen que en efecto, el demandante es el propietario de la finca cuya
+afectación alude y que dicha finca se encuentra dentro del globo de terreno destinado para el establecimiento de la
+denominada "Vereda de la Educación, Dr. Rafael Benítez Palacio", lo que permitiría comprobar las aseveraciones del
+demandante.
+
+Asi también destaca que no se ha acreditado en el proceso la propiedad de la finca 1355, inscrita en el tomo 121, folio 382
+y su ubicación física, motivo por el cual se dificulta el poder establecer si se han infringido los artículos 13, 17 y 69 de la
+Ley 106 de 1973, que se refiere al régimen municipal.
+
+No obstante lo expuesto, la Procuraduría se abstiene de emitir concepto para esperar a lo que pueda comprobarse en la
+etapa probatoria. (f. 22).
+
+V. DECISIÓN DELA SALA.
+La Sala pasa a resolver el mérito de la causa, con base a los planteamientos que a continuación se exponen.
+
+La acción contenciosa bajo análisis, tiene por objeto que se revoque el Acuerdo Municipal No. 24 del 16 de septiembre de
+1992, por medio del cual el Consejo Municipal del Distrito David dispone de un globo de terreno para convertirlo en una
+vereda peatonal, la cual ha sido denominada como "Vereda de la Educación Dr. Rafael Benítez Palacio", sin especificar o
+identificar el mismo, de manera que pueda determinarse que en efecto se trata de un terreno municipal susceptible de ser
+destinados a estos fines.
+
+Según advierte el demandante, el Consejo Municipal del Distrito de David, ha dispuesto de este bien infringiendo normas
+legales que le impiden proceder en la forma como se señala, ya que debió establecerse en primer lugar, que dicho terreno
+era de propiedad Wuñiteipal, y en caso de que el mismo fuese de propiedad privada debió seguirse el proceso de
+expropiación que señala Ja ley.
+
+El Tribunal advierte que, el procéso no cuenta con más elementos de juicio que las alegaciones de las partes. Puede verse
+en ese sentido, que no $e had incorporado al proceso las constancias que acrediten que en efecto, el globo de terreno
+destinado'al uso como vereda pgatonal es de propiedad municipal o que dicha vereda peatonal compromete ttienos de
+propiedad privada. / 3
+
+Tratándose de una acción de nulidad, debió probarse en el proceso la ostensible afectación al ordenamiento legal,
+circunstancia esta que hubiese sido posible acreditar a través de la prueba de que tales terrenos no eran de propiedad del
+municipio, ya que la aportación del título de propiedad de la finca que se alega afectada por la decisión de la autoridad
+municipal, en realidad estaría demostrando la afectación de derechos subjetivos que no pueden ser reparados a través de
+una acción contenciosa de nulidad, puesto que el objetivo o la pretensión en este caso es objetiva. .
+
+Debemos entonces concluir, que bajo los parámetros del artículo 46 del la Ley 38 de 2000, los actos administrativos que
+se encuentren en firme, como lo es el presente acuerdo que data del 16 de septiembre de 1992, deben presumirse legales
+mientras no sean declarados contrarios a la ley, y para que esto proceda, es necesario contar con el elemento probatorio
+capaz de desvirtuar esa presunción de legalidad,
+
+Luego de lo expuesto, le resta a la Sala negar la pretensión del demandante y así procede a declararlo.
+
+En consecuencia, la Sala Tercera de la Corte Suprema, administrando justicia en nombre de la República y por autoridad
+de la Ley, DECLARA QUE NO ES NULO POR ILEGAL, el Acuerdo Municipal No. 24 del 16 de septiembre de 1992,
+dictado por el Consejo Municipal del Distrito de David.
+
+NOTIFÍQUESE.
+Winston Spadafora F.
+Adán Arnulfo Arjona
+Victor L. Benavides P.
+JANINA SMALL
+SECRETARIA
+
+Exp. 199-05
+
+DEMANDA CONTENCIOSO ADMINISTRATIVA DE NULIDAD, INTERPUESTA POR EL LICENCIADO
+GIOVANNI A. FLETCHER, EN REPRESENTACIÓN DE PEDRO ACOSTA ISTURAIN PARA QUE SE DECLARE
+NULO, POR ILEGAL, EL ACTO ADMINISTRATIVO CONSISTENTE EN LA OMISIÓN ADMINISTRATIVA EN
+QUE INCURRIÓ EL ENTE REGULADOR DE LOS SERVICIOS PÚBLICOS (AHORA AUTORIDAD NACIONAL
+DE LOS SERVICIOS PÚBLICOS), AL NO EMITIR LA AUTORIZACIÓN RESPECTIVA QUE LE PERMITIERE
+PUBLICAR A LAS EMPRESAS DE DISTRIBUCIÓN ELÉCTRICA LA NUEVA ACTUALIZACIÓN TARIFARIA
+APLICABLE AL SEMESTRE DE ENERO A JUNIO DEL 2005.
+
+MAGISTRADO PONENTE: ADAN ARNULFO ARJONA L.
+
+CORTE SUPREMA DE JUSTICTA.- SALA DE LO CONTENCIOSO ADMINISTRATIVO.-
+Panamá, cuatro (4) de marzo de dos mil nueve (2009).-
+
+VISTOS:
+
+El Licenciados Giovanni Fletcher, quien actúa en representación de PEDRO ACOSTA ISTURAIN ha promovido
+Demanda Contencioso-Administrativa de Nulidad, a fin de que se declare nulo, por ilegal, el acto administrativo
+consistente en la omisión administrativa en que incurrió el Ente Regulador de los Servicios Públicos, actual Autoridad
+Nacional de los Servicios Públicos, en adelante denominada, la autoridad, al no emitir la autorización respectiva que le
+permitiera publicar a las empresas de distribución eléctrica la nueva actualización tarifaria aplicable al semestre de enero a
+junio del 2005.
+
+l. EL ACTO ADMINISTRATIVO IMPUGNADO:
+
+El acto administrativo que ha sido demandado consiste en la alegada omisión en que incurrió la autoridad al no emitir la
+autorización administrativa que le permitiera publicar a las empresas de distribución eléctrica la nueva actualización
+tarifaria aplicable al semestre de enero a junio de 2005.
+
+La precitada autorización que, a juicio del demandante, debió expedir la autoridad, es el acto administrativo que le permite
+a las empresas de distribución eléctrica aplicar nuevas tarifas, previa su publicación en dos o más diarios de circulación
+nacional.
+
+Estima el recurrente que no habiéndose emitido la respectiva autorización por parte de la autoridades; han-shio violados
+los intereses de los usuarios del sistema eléctrico nacional, quienes se verán afectados con la implementagión: de una
+AA », EN .
+
+actualización tarifárig, que no cumple con el debido procedimiento administrativo, A
+
+II. CARGOS DE ILEGALIDAD:
+
+De acuerdo a la argumentación del demandante la omisión administrativa de la autoridad viola lo dispuesto en el artículo
+99 de la Ley 6 de 3 de febrero de 1997, tal cual fue modificado por el Decreto Ley 10 de 26 de febrero de 1998 y el
+párrafo final del artículo 46 de la Ley 38 de 2000.
+
+La Ley 6 de 1997, modificada por el Decreto Ley No. 10 de 26 de febrero de 1998, contiene el "Marco Regulatorio e
+Institucional para la Prestación del Servicio Público de Electricidad", y establece el régimen a que se sujetarán las
+actividades de generación, distribución y comercialización de energía eléctrica, en los casos en que no exista libre
+competencia. Su artículo 99, regula lo concerniente a la Actualización de Tarifas, disponiendo lo siguiente:
+
+"Artículo 99. Actualización de Tarifas. Durante el período de vigencia de cada fórmula tarifaria, las empresas de
+distribución y las de transmisión podrán actualizar las tarifas base, aprobadas por el Ente Regulador para el período
+respectivo, utilizando el índice de precio de la energía comprada en bloque y las fórmulas de ajuste establecidas por el
+Ente Regulador, las cuales tomarán en cuenta el índice de precios al consumidor emitido por la Contraloría General de la
+República. Cada vez que estas empresas actualicen tarifas, deberán comunicar los nuevos valores al Ente Regulador y
+publicarlas con sesenta días o más de anticipación a su aplicación, por lo menos, dos veces en dos diarios de circulación
+nacional."
+
+Señala la parte actora, que la norma en cita ha resultado infringida en concepto de violación directa por omisión, toda vez
+que la omisión en que incurrió la autoridad con respecto a la autorización de publicación para el semestre enero - junio de
+2005, representa una infracción del deber o mandato legal que debió cumplirse previa la aplicación de una nueva
+actualización tarifaria,
+
+Se aduce además, que la omisión administrativa infringe el párrafo final del artículo 46 de la Ley 38 de 2000, que a la
+letra señala:
+
+"Artículo 46: Los decretos, resoluciones y demás actos administrativos reglamentarios o aquellos que contengan normas
+de efecto general, solo serán aplicables desde su promulgación en la Gaceta Oficial, salvo que el instrumento respectivo
+establezca su vigencia para una fecha posterior”,
+
+Argumenta el demandante que la norma legal transcrita ha sido infringida en concepto de quebrantamiento de las
+formalidades legales, ya que la orden que debiera motivar la actualización tarifaria, no ha sido promulgada en gaceta
+oficial. Adicionalmente, señala que "no habiendo el ENTE REGULADOR pasado a PROMULGAR algún tipo de ACTO
+ADMINISTRATIVO en tal sentido, mal puede asimilarse que tenga eficacia jurídica para algún efecto, la
+DECLARATORIA de ACTUALIZACIÓN TARIFARIA que se muestra en su SITIO o PAGINA WEB; siendo violatoria
+la aplicación inmediata que del mismo (aumento) se pretenda o quiera hacerse...” (ver foja 12 del expediente contentivo
+del presente proceso).
+
+III. INFORME DE ACTUACIÓN RENDIDO POR LA AUTORIDAD DEMANDADA:
+
+De acuerdo al trámite correspondiente, se corrió traslado de la demanda al funcionario responsable del acto acusado, en
+vías de que rindiera un informe explicativo de su actuación.
+
+Así lo hizo el Director Presidente del Ente Regulador de los Servicios Públicos, a través de la Nota No, DPER-1466-05 de
+23 de junio de 2005, en la que de además de reseñar los hechos que originaron la controversia, se opuso a los cargos de
+ilegalidad presentados, en los siguientes términos:
+
+El Ente Regulador destaca lo dispuesto en el numeral 4 del artículo 20 de la Ley 6 de 3 de febrero de 1997, mediante la
+cual se dicta el marco regulatorio e institucional para la prestación del servicio público de electricidad. Dicha norma
+contempla la obligación de la autoridad de establecer los criterios, metodología y fórmulas para la fijación de las tarifas de
+los servicios públicos de electricidad en los casos en que no haya libre competencia.
+
+Los precitados criterios, metodologías y fórmulas para la fijación de las tarifas eléctricas, se encuentran contenidas en el
+documento conocido como Régimen Tarifario de Distribución y Comercialización de Electricidad, el cual tiene una
+vigencia de 4 años, de conformidad con lo que estipula el artículo 100 de la Ley 6 de 1997.
+
+Señala que el régimen tarifario vigente a la fecha, comenzó a regir el 1? de julio de 2002 y culminaba el 30 de junio de
+2006.
+
+La parte 1v del egiten Tarifario, que se refiere a la actualización tarifaria, establece en el punto 1 que los cargos
+tarifarios aprobados y- que'ostén vigentes en el período tarifario que va del 1” de julio de 2002 al 30 de junio de 2006, se
+ajustarían semestráimente, - A
+
++
+
+En cuánto al tema dé la actualización tarifaria que existe por mandato legal y que se encuentra contemplada en.el artículo
+99 de la Ley 6 de. 1996, cya infracción ha sido alegada por la parte demandante, se dispone: que las” “Empresas
+distribuidoras tieneñ la la gbligación de comunicar a la autoridad los nuevos valores de la actualización tarifaria y y Publicar
+
+dichos valores con un mínimo de 60 días a la fecha de su aplicación. La obligación de publicación, no se encuentra
+supeditada a ninguna autorización emitida por la autoridad, ya sea mediante resolución o acto administrativo.
+
+La norma que se estima infringida no indica que para que las empresas publiquen los valores de la actualización, se
+requiere de un mandato o autorización de la autoridad.
+
+Por otra parte, corresponde a la autoridad, en cumplimiento de su función fiscalizadora y en atención al numeral 6 del
+artículo 20 de la Ley 6 de 1997, verificar que las actualizaciones tarifarias respondan a los costos reales asumidos por la
+distribuidora, de conformidad con la fórmula, metodología y criterios establecidos en el régimen tarifario.
+
+Para la actualización tarifaria correspondiente al semestre del | de julio al 31 de diciembre de 2004, la autoridad,
+preocupada por el ajuste solicitado, el cual se traducía en una aumento promedio del 9,11% para los clientes de las
+empresas distribuidoras, procedió a emitir la Resolución No. J.D.-4652 de 28 de abril de 2008, mediante la cual se
+exceptuó a las distribuidoras de publicar la actualización tarifaria correspondiente a dicho semestre, hasta tanto recibiesen
+la instrucción correspondiente.
+
+Debido a que el 24 de junio de 2004 la autoridad aún no había sido informada sobre la decisión de aporte al fondo de
+estabilización tarifaria y dado que había que dar cumplimiento a la publicación de la actualización tarifaria se procedió a
+emitir la Resolución JD-4763 de 24 de junio de 2004, con la cual se dejó sin efecto la instrucción contenida en la
+Resolución JD-4652,
+
+Reitera que ni las empresas de distribución, ni la de transmisión, requieren de autorización de la autoridad para publicar
+sus actualizaciones tarifarias y explica que luego de recibida la información de la actualización por parte de las empresas,
+la autoridad procede a revisar las mismas, conforme al régimen tarifario. De no ajustarse a lo dispuesto en la
+reglamentación, procede a solicitarse la modificación de la actualización.
+
+Hace referencia a la publicación que aparece en la página electrónica de las tarifas eléctricas del primer semestre de 2005,
+misma que se trata de las tarifas que se aplicaron a los clientes luego de la revisión de la actualización realizada por la
+autoridad, las cuales contienen el ajuste realizado en atención al aporte de B/.6,394.113.00 efectuado por el gobierno al
+fondo de estabilización tarifaria, a fin de evitar que los clientes asumieran la totalidad del aumento de la tarifa.
+
+En estas circunstancias, el Ente Regulador concluye su informe señalando que su conducta se encuentra enmarcada dentro
+de la legalidad.
+
+ÓN DE LA PROCURADURÍA DE LA ADMINISTRACIÓ
+
+Al recibir traslado de la demanda, para que emitiese concepto en interés del orden legal, la Señora Procuradora de la
+Administración suscribió la Vista Fiscal No. 015 de 13 de enero de 2006, en la que se opone a la nulidad solicitada por el
+demandante.
+
+La representante del Ministerio Público analiza los cargos de ilegalidad que se endilgan al acto acusado y concluye que
+”...la obligación de las empresas prestadoras del servicio público de electricidad de publicar la actualización de las tarifas,
+no está supeditada a aprobación alguna por parte del Ente Regulador...” (ver foja 72 del expediente).
+
+V. DECISIÓN DE LA SALA TERCERA:
+
+Una vez cumplidos los trámites previstos para estos procesos, esta Superioridad entra a desatar la controversia instaurada,
+previas las consideraciones siguientes:
+
+Sostiene el recurrente que la omisión por parte de la autoridad al no emitir la autorización que le permitiera a las empresas
+distribuidoras de electricidad publicar la nueva actualización tarifaria aplicable al semestre de enero a junio del 2005, es
+violatoria de lo dispuesto en el artículo 99 de la Ley 6 de 3 de febrero de 1997, modificada por el Decreto Ley 10 de 26 de
+febrero de 1998 y en el párrafo final del artículo 46 de la Ley 38 de 2000.
+
+A juicio del demandante, la autoridad omitió dictar la autorización que le permite a las empresas de distribución eléctrica
+publicar la propuesta de actualización tarifaria al semestre de enero a junio de 2005, lo que viola derechos e intereses de
+los usuarios del sistema eléctrico nacional.
+
+Adicionalmente, expresa que la omisión de la autoridad infringió lo dispuesto en la Ley 38 de 2000, ya que no se dictó, ni
+se publicó en la gaceta oficial el acto administrativo que permite a las empresas de distribución eléctrica publicar la
+propuesta de actualización tarifaria en comento.
+
+Una vez examinados con detenimiento los cargos de ilegalidad, esta Superioridad ha de manifestar que disiente de las
+
+argumentaciones de la parte actora, al no vislumbrar vicios de nulidad en la actuación de la autoridad.
+C . AE Ñ
+
+El Ente Regulador de los Servicios Públicos -actualmente denominado Autoridad Nacional de los Servicios Públicos-, se
+encuentra debidamente facultado, a través de la Ley 6 de 1997, modificada por el Decreto Ley 10 de 1998, para regular el
+ejercicio de las actividades del sector eléctrico y establecer los criterios, metodologías y fórmulas para la fijación de las
+tarifas.
+
+En uso de aquella facultad, los cuadros tarifarios que deben ser preparados y presentados por las empresas de transmisión
+y distribución eléctrica, se encuentran sujetos a la aprobación de la autoridad, quien deberá además definir las fórmulas
+tarifarias para los servicios de transmisión, distribución, venta a clientes regulados y operación integrada.
+
+Las fórmulas tarifarias aprobadas tendrán una vigencia de cuatro (4) años, siendo menester aclarar que el régimen tarifario
+que se encontraba vigente al momento de la interposición de la acción de nulidad comenzó a regir el 1 de julio de 2002 y
+culminaba el 30 de junio de 2006.
+
+En esta misma línea de pensamiento, cabe señalar que las empresas de distribución y de transmisión eléctrica pueden, de
+conformidad con la ley, actualizar las tarifas base de cada fórmula tarifaria que ha sido previamente aprobada por la
+autoridad para el período de vigencia respectivo, siempre y cuando se cumplan las condiciones estipuladas en el artículo
+99 de la Ley 6 de 1997.
+
+Así, cada vez que las empresas actualicen las tarifas, deberán comunicar los nuevos valores a la autoridad y publicarlas en
+diarios de circulación nacional con 60 días o más de anticipación a su aplicación, de forma tal que el consumidor tenga
+
+acceso a la información,
+
+De lo anterior se deduce que la obligación de las empresas prestadoras del servicio público de electricidad de publicar las
+actualizaciones de tarifas, no se encuentra supeditada a aprobación alguna por parte de la autoridad,
+
+Dado lo expresado, la alegada omisión de la autoridad no constituye una infracción de las normas aducidas por el
+recurrente, por lo que esta Sala se ve precisada a negar las pretensiones contenidas en la demanda.
+
+En mérito de lo expuesto, la SALA TERCERA DE LA CORTE SUPREMA DE JUSTICIA, administrando justicia en
+nombre de la República y por autoridad de la Ley, DECLARA QUE NO ES ILEGAL, la falta de autorización por parte
+del Ente Regulador de los Servicios Públicos (actual Autoridad Nacional de los Servicios Públicos), a las empresas de
+distribución eléctrica, previa a la publicación de la actualización tarifaria aplicable al semestre de enero a junio del 2005,
+NOTIFÍQUESE Y PUBLÍQUESE,
+
+ADAN ARNULFO ARJONA L.
+
+VICTOR L. BENAVIDES P.
+
+WINSTON SPADAFORA F,
+
+JANINA SMALL
+
+SECRETARIA
