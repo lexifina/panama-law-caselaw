@@ -1,0 +1,18 @@
+# Fallo de 2023-11-27 (Corte Suprema De Justicia)
+
+QUE DECLARA QUE ES INCONSTITUCIONAL LA LEY N°406 DE 20 DE OCTUBRE DE 2023, “QUE APRUEBA EL CONTRATO DE CONCESIÓN MINERA ENTRE EL ESTADO Y LA SOCIEDAD MINERA PANAMÁ, S.A.”.
+
+- Tribunal: Corte Suprema De Justicia
+- Gaceta Oficial: 29922 de 2023-12-02
+- Legispan: <https://legispan.asamblea.gob.pa/norms/d82b1627-9c14-4307-9fdc-097c4901acbf>
+- PDF: <https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2020/2023/FALLO/Marissa%20Franco_29922_2023_12_2_CORTE%20SUPREMA%20DE%20JUSTICIA_2.pdf>
+
+## Texto
+
+Año CXXIIPanamá, R. de Panamá sábado 02 de diciembre de 2023N° 29922
+
+CONTENIDO
+
+CORTE SUPREMA DE JUSTICIA Fallo N° S/N (De lunes 27 de noviembre de 2023)
+
+QUE DECLARA QUE ES INCONSTITUCIONAL LA LEY N°406 DE 20 DE OCTUBRE DE 2023, “QUE APRUEBA EL CONTRATO DE CONCESIÓN MINERA ENTRE EL ESTADO Y LA SOCIEDAD MINERA PANAMÁ, S.A.”.
