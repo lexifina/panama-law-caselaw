@@ -1,0 +1,9 @@
+# Panama law: case law
+
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Panama's case law, which global-law reads at `panama/national/caselaw/`.
+
+Rulings printed in the Gaceta Oficial de Panamá, as indexed by Legispan (Asamblea Nacional): mainly the Corte Suprema de Justicia's rulings on unconstitutionality (Pleno) and contentious-administrative nullity (Sala Tercera), which must be published in the Gaceta, plus Inter-American Court judgments against Panama that the Gaceta printed. One file and one commit per ruling, in date order, dated the day of the ruling. Text is the text layer Legispan holds, except for 753 rulings Legispan holds only as scans: their text is read by OCR, and each says so in its front matter (`text_source`) and its commit (`Text-source: text by OCR ...`). OCR text is checked (a Spanish vocabulary test, the ruling's own date line or year) and held when it fails; scans not yet read are held too. When Legispan holds a whole Gaceta issue, the ruling is cut out of it. Rulings that cannot be separated from their issue, and protected cases (minors, family and civil status, sexual offences, health, asylum) are left out. Layout: `<court>/<year>/<date>-<kind>-<subject>.md`, each with YAML front matter (court, date, number, url, source).
+
+The Órgano Judicial's own sites (organojudicial.gob.pa, Registro Judicial) refuse automated access and are not used, so the Court's other published rulings are not here yet.
+
+Currently: 795 rulings from 1948-07-24 to 2026-01-29, of the 1,060 rulings Legispan lists (7.95% of an estimated 10,000 published decisions of the apex courts); 265 held back. By court: Corte Suprema de Justicia de Panamá 793, Corte Interamericana de Derechos Humanos (casos contra Panamá) 2.
